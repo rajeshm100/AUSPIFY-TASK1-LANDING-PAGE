@@ -1,4 +1,4 @@
-﻿# GharBhojan
+﻿ # GharBhojan
 
 ## Project overview
 
@@ -36,6 +36,18 @@ AUSPIFY-TASK1-LANDING-PAGE/
 - HTML5
 - CSS3
 - SVG illustration
+
+## Responsive Design
+
+The page adjusts its layout for different viewport widths:
+
+- **600px and below:** Feature cards appear in one column.
+- **Above 600px to 900px:** Feature cards appear in two columns, with the third card centered below.
+- **Above 900px:** All three feature cards appear in one row.
+- **Below 768px:** The hero content and contact section use a stacked layout.
+- **768px and above:** The hero content and contact section use side-by-side layouts.
+
+At 768px and below, the contact illustration uses a smaller maximum width. The page also respects reduced-motion preferences by disabling smooth scrolling and button transitions.
 
 ## How to use
 
