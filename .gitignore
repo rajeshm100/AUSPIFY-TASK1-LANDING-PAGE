@@ -1,0 +1,9 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Notepad++ backup files (if enabled in Preferences > Backup)
+*.bak
+
+# Local environment or secret files
+.env
