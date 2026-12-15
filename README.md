@@ -1,4 +1,4 @@
-﻿ # GharBhojan
+﻿# GharBhojan
 
 ## Project overview
 
@@ -8,9 +8,11 @@ GharBhojan is a landing page for a homestyle tiffin service. It introduces the s
 
 [Visit GharBhojan](https://rajeshm100.github.io/AUSPIFY-TASK1-LANDING-PAGE/)
 
-## Screenshot
+## Screenshots
 
-![GharBhojan landing page displayed on desktop](screenshots/desktop.png)
+![GharBhojan landing page displayed on desktop](screenshots/desktop1.png)
+
+![GharBhojan landing page displayed on desktop](screenshots/desktop2.png)
 
 ## Project structure
 
@@ -20,7 +22,8 @@ AUSPIFY-TASK1-LANDING-PAGE/
 ├── styles.css          # Page styling and responsive layout
 ├── README.md           # Project documentation
 └── screenshots/
-    └── desktop.png     # Desktop preview
+    ├── desktop1.png     # Desktop preview
+    └── desktop2.png     # Desktop preview
 ```
 
 ## Features
