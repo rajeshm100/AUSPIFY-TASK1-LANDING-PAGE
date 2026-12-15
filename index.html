@@ -1,75 +1,140 @@
-<!-- index.html -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Hot, homestyle daily tiffins delivered across the city.">
-  <title>GharBhojan | Homestyle Tiffins</title>
+  <meta name="description" content="GharBhojan brings homestyle meals to your doorstep.">
+  <title>GharBhojan | Homestyle Meals</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="container nav" aria-label="Main navigation">
+  <header>
+    <div class="container">
       <a class="logo" href="#home">GharBhojan</a>
-      <div class="nav-links">
-        <a href="#benefits">Why us</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Why GharBhojan</a></li>
+          <li><a href="#contact">Order</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="home">
-    <section class="hero">
+  <main>
+    <section class="hero" id="home">
       <div class="container">
-        <p class="eyebrow">A little taste of home</p>
-        <h1>Homestyle meals, delivered daily.</h1>
-        <p>Enjoy hot, comforting tiffins delivered across the city. Good food for your busiest days.</p>
-        <a class="button" href="#contact">Ask about tiffins</a>
+        <div class="hero-layout">
+          <div class="hero-text">
+            <h1>Homestyle meals, made with care</h1>
+            <p>
+              Enjoy the comfort of a delicious homemade tiffin,
+              delivered to your doorstep.
+            </p>
+            <a class="button" href="#contact">Order a meal</a>
+          </div>
+
+          <div class="hero-illustration">
+            <svg viewBox="0 0 360 300" role="img"
+              aria-label="Steaming three-tier tiffin dabba and a bowl of hot dal">
+              <!-- Warm backdrop -->
+              <circle cx="180" cy="160" r="115" fill="#f9ead8" />
+
+              <!-- Steam -->
+              <path d="M135 58 C128 45, 145 35, 138 22"
+                fill="none" stroke="#d9531e" stroke-width="4"
+                stroke-linecap="round" />
+              <path d="M165 52 C158 38, 175 28, 168 15"
+                fill="none" stroke="#f4a226" stroke-width="4"
+                stroke-linecap="round" />
+              <path d="M195 58 C188 45, 205 35, 198 22"
+                fill="none" stroke="#d9531e" stroke-width="4"
+                stroke-linecap="round" />
+
+              <!-- Tiffin frame and handle -->
+              <path d="M115 95 L115 245 M215 95 L215 245"
+                stroke="#2d1e17" stroke-width="6" stroke-linecap="round" />
+              <path d="M115 95 Q165 68 215 95"
+                fill="none" stroke="#2d1e17" stroke-width="6"
+                stroke-linecap="round" />
+              <rect x="148" y="74" width="34" height="10" rx="5"
+                fill="#d9531e" />
+
+              <!-- Tiffin tiers -->
+              <rect x="122" y="105" width="86" height="42" rx="8"
+                fill="#ffffff" stroke="#2d1e17" stroke-width="4" />
+              <rect x="122" y="105" width="86" height="10" rx="4"
+                fill="#f4a226" />
+
+              <rect x="122" y="151" width="86" height="42" rx="8"
+                fill="#ffffff" stroke="#2d1e17" stroke-width="4" />
+              <rect x="122" y="151" width="86" height="10" rx="4"
+                fill="#d9531e" />
+
+              <rect x="122" y="197" width="86" height="44" rx="8"
+                fill="#ffffff" stroke="#2d1e17" stroke-width="4" />
+              <rect x="122" y="197" width="86" height="10" rx="4"
+                fill="#f4a226" />
+
+              <!-- Bowl of dal -->
+              <path d="M210 205 Q255 205 295 205 Q290 245 252 245 Q215 245 210 205 Z"
+                fill="#d9531e" stroke="#2d1e17" stroke-width="4" />
+              <ellipse cx="252.5" cy="205" rx="42" ry="8"
+                fill="#f4a226" stroke="#2d1e17" stroke-width="3" />
+              <circle cx="248" cy="205" r="4" fill="#2e7d32" />
+              <circle cx="258" cy="204" r="3" fill="#2e7d32" />
+
+              <!-- Ground shadow -->
+              <ellipse cx="185" cy="252" rx="115" ry="8" fill="#e6d2bc" />
+            </svg>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section container" id="benefits">
-      <h2>Good food, made simple</h2>
-      <div class="features">
-        <article class="feature">
-          <h3>Homestyle cooking</h3>
-          <p>Comforting meals inspired by the food you love at home.</p>
-        </article>
-        <article class="feature">
-          <h3>Made for your day</h3>
-          <p>Spend less time planning lunch and more time enjoying it.</p>
-        </article>
-        <article class="feature">
-          <h3>Citywide delivery</h3>
-          <p>Enjoy a convenient meal at home or at work.</p>
-        </article>
+    <section class="features" id="features">
+      <div class="container">
+        <h2>Why choose GharBhojan?</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Homestyle taste</h3>
+            <p>Enjoy comforting meals inspired by home cooking.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Freshly prepared</h3>
+            <p>Delicious food prepared with care for your mealtime.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Convenient ordering</h3>
+            <p>Get in touch by email, WhatsApp, or phone to place an order.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact">
-  <div class="container">
-    <h2>Ready for a homestyle meal?</h2>
-    <p>Get in touch to ask about our menu, delivery areas, and pricing.</p>
-
-    <div class="contact-buttons">
-      <a class="button" href="mailto:hello@example.com?subject=Tiffin%20order">
-        Email us
-      </a>
-      <a class="button" href="https://wa.me/919876543210">
-        Order on WhatsApp
-      </a>
-      <a class="button" href="tel:+919876543210">
-        Call to order
-      </a>
-    </div>
-  </div>
-</section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Ready for a homestyle meal?</h2>
+        <p>Get in touch to ask about our menu, delivery areas, and pricing.</p>
+        <div class="contact-buttons">
+          <a class="button" href="mailto:hello@example.com?subject=Tiffin%20order">
+            Email us
+          </a>
+          <a class="button" href="https://wa.me/919876543210">
+            Order on WhatsApp
+          </a>
+          <a class="button" href="tel:+919876543210">
+            Call to order
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
+  <footer>
     <div class="container">
-      <p>&copy; GharBhojan. Made for homestyle food lovers.</p>
+      <p>&copy; 2026 GharBhojan. All rights reserved.</p>
     </div>
   </footer>
 </body>
