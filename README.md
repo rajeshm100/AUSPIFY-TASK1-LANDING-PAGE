@@ -2,8 +2,7 @@
 
 ## Project overview
 
-GharBhojan is a landing page for a homestyle tiffin service.
-It introduces the service and helps visitors find out how to order.
+GharBhojan is a landing page for a homestyle tiffin service. It introduces the service and helps visitors find out how to order.
 
 ## Live website
 
@@ -27,17 +26,17 @@ AUSPIFY-TASK1-LANDING-PAGE/
 ## Features
 
 - Responsive layout for desktop and mobile screens
-- Custom hero illustration
-- Contact section for customer inquiries
-- Static website that can be hosted on GitHub Pages
+- Custom SVG illustrations
+- Contact options for customer inquiries
+- Static website suitable for hosting on GitHub Pages
 
 ## Built with
 
 - HTML5
 - CSS3
-- SVG illustration
+- SVG
 
-## Responsive Design
+## Responsive design
 
 The page adjusts its layout for different viewport widths:
 
@@ -53,17 +52,7 @@ At 768px and below, the contact illustration uses a smaller maximum width. The p
 
 1. Browse the page to learn about GharBhojan.
 2. Go to the order section.
-3. Use the available contact option to ask about a meal.
-
-## Future improvements
-
-- Add a menu with meal options and prices.
-- Include customer testimonials.
-
-## Known limitations
-
-- Meal availability and prices are not displayed online.
-- Orders are not processed through the website.
+3. Use an available contact option to ask about a meal.
 
 ## Run locally
 
@@ -74,6 +63,17 @@ git clone https://github.com/rajeshm100/AUSPIFY-TASK1-LANDING-PAGE.git
 ```
 
 Open the project folder, then open `index.html` in your browser.
+
+## Future improvements
+
+- Add a menu with meal options and prices.
+- Include customer testimonials.
+
+## Known limitations
+
+- Meal availability and prices are not displayed online.
+- Orders are not processed directly through the website.
+- The placeholder phone number, email address, and form ID must be replaced before the contact options can be used.
 
 ## Deployment
 
