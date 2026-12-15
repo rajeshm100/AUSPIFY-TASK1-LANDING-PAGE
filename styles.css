@@ -119,9 +119,11 @@ nav a:hover {
   border-radius: 0.5rem;
   background-color: #d9531e;
   color: #fff;
+  font: inherit;
   font-weight: bold;
   text-align: center;
   text-decoration: none;
+  cursor: pointer;
   transition: background-color 0.2s, border-color 0.2s;
 }
 
@@ -131,7 +133,10 @@ nav a:hover {
   background-color: #a93c12;
 }
 
-a:focus-visible {
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
   outline: 3px solid #2e7d32;
   outline-offset: 3px;
 }
@@ -179,15 +184,56 @@ a:focus-visible {
 .contact {
   padding: 4rem 0;
   background-color: #f9ead8;
+}
+
+.contact h2 {
   text-align: center;
+}
+
+.contact-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.contact-details h3 {
+  margin-top: 0;
 }
 
 .contact-buttons {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 0.75rem;
   margin-top: 1.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #2d1e17;
+  font: inherit;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  margin-top: 0.5rem;
 }
 
 /* Footer */
@@ -216,5 +262,9 @@ footer p {
 
   .feature-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact-columns {
+    grid-template-columns: 1fr 1fr;
   }
 }
